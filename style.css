@@ -38,7 +38,7 @@ footer{border-top:1px solid #3b3936}
 
 
 /* Fotografia escolhida para a capa */
-.hero-cover-image{background-image:linear-gradient(rgba(10,10,10,.12),rgba(10,10,10,.24)),url('assets/raquel-cover.jpg');background-size:cover;background-position:center 46%}
+.hero-cover-image{background-image:linear-gradient(rgba(10,10,10,.12),rgba(10,10,10,.24)),url('586322ED-481D-4401-9C44-C8C17ECB223C.jpg');background-size:cover;background-position:center 46%}
 .hero-cover-image .cover-placeholder{display:none}
 .hero-cover-name{color:rgba(245,243,239,.34);-webkit-text-stroke:1px rgba(255,255,255,.5);mix-blend-mode:screen}
 @media(max-width:700px){.hero-cover-image{background-position:center 44%}}
