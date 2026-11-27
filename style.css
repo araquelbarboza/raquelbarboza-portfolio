@@ -71,3 +71,12 @@ body,.top,footer,.intro,.work,.notes{background:#ffffff !important;color:#171717
 .section-head{border-color:#dedbd5}
 .top nav a,.hero-kicker,.side-note,.image-note,.section-head span,.project-meta p,footer span,footer>a:last-child{color:#77736e}
 .project-meta h3{color:#171717}
+
+
+/* Encerramento: contato direto e minimalista */
+.contact{background:#fff!important;color:#171717;padding:90px 12vw;border-top:1px solid #dedbd5}
+.contact .eyebrow{color:#77736e}
+.contact-list{display:flex;flex-direction:column;align-items:flex-start;gap:18px;margin-top:48px}
+.contact-list a{font:clamp(20px,3vw,34px) 'Playfair Display',serif;color:#171717;border-bottom:1px solid #dedbd5;padding-bottom:8px}
+.contact-list a:hover{color:#77736e}
+@media(max-width:700px){.contact{padding:75px 7vw}.contact-list{gap:16px}}
