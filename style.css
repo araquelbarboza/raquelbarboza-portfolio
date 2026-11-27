@@ -11,3 +11,16 @@ body{background:var(--paper);color:var(--ink)}
 .section-head{border-color:var(--line)}
 .image-placeholder{background:#242321;color:#c5c0b8;background-image:linear-gradient(135deg,#292725,#111)}
 footer{background:#0b0b0b;border-top:1px solid var(--line)}
+
+
+/* Grafite suave — base da nova abertura */
+:root{--paper:#191919;--ink:#f1efeb;--muted:#aaa7a1;--line:#3b3936}
+body{background:#191919;color:#f1efeb}
+.top,footer,.intro,.work,.notes{background:#191919;color:#f1efeb}
+.top{border-color:#3b3936}
+.intro{border-color:#3b3936}
+.section-head{border-color:#3b3936}
+.top nav a,.hero-kicker,.side-note,.image-note,.section-head span,.project-meta p,footer span,footer>a:last-child{color:#aaa7a1}
+.project-meta h3{color:#f1efeb}
+.image-placeholder{background:#292929;color:#c9c5bd;background-image:linear-gradient(135deg,#343230,#1d1d1d)}
+footer{border-top:1px solid #3b3936}
