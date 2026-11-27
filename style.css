@@ -35,3 +35,10 @@ footer{border-top:1px solid #3b3936}
 .hero-cover-name{position:relative;z-index:2;margin:0;padding:0 4vw;text-align:center;font:500 clamp(48px,9vw,124px)/1 'Playfair Display',serif;letter-spacing:-.055em;color:rgba(245,243,239,.48);-webkit-text-stroke:1px rgba(255,255,255,.34);text-shadow:0 2px 35px rgba(0,0,0,.12)}
 .hero-cover-link{position:absolute;z-index:2;bottom:38px;left:50%;transform:translateX(-50%);font:9px 'DM Mono',monospace;letter-spacing:.13em;color:rgba(255,255,255,.82);border-bottom:1px solid rgba(255,255,255,.45);padding-bottom:9px;white-space:nowrap}
 @media(max-width:700px){.hero-cover{min-height:560px}.hero-cover-top{top:24px;left:6vw;right:6vw}.hero-cover-top span:last-child{display:none}.hero-cover-name{font-size:clamp(43px,11vw,76px)}.hero-cover-link{bottom:28px}}
+
+
+/* Fotografia escolhida para a capa */
+.hero-cover-image{background-image:linear-gradient(rgba(10,10,10,.12),rgba(10,10,10,.24)),url('assets/raquel-cover.jpg');background-size:cover;background-position:center 46%}
+.hero-cover-image .cover-placeholder{display:none}
+.hero-cover-name{color:rgba(245,243,239,.34);-webkit-text-stroke:1px rgba(255,255,255,.5);mix-blend-mode:screen}
+@media(max-width:700px){.hero-cover-image{background-position:center 44%}}
