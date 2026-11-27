@@ -61,3 +61,13 @@ footer{border-top:1px solid #3b3936}
   mix-blend-mode:normal !important;
   text-shadow:0 2px 24px rgba(0,0,0,.18) !important;
 }
+
+
+/* Fundo claro para o site; preserva a capa fotográfica e as seções de destaque */
+:root{--paper:#ffffff;--ink:#171717;--line:#dedbd5}
+body,.top,footer,.intro,.work,.notes{background:#ffffff !important;color:#171717}
+.top{border-color:#dedbd5}
+.intro{border-color:#dedbd5}
+.section-head{border-color:#dedbd5}
+.top nav a,.hero-kicker,.side-note,.image-note,.section-head span,.project-meta p,footer span,footer>a:last-child{color:#77736e}
+.project-meta h3{color:#171717}
