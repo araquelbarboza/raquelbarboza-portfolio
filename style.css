@@ -42,3 +42,6 @@ footer{border-top:1px solid #3b3936}
 .hero-cover-image .cover-placeholder{display:none}
 .hero-cover-name{color:rgba(245,243,239,.34);-webkit-text-stroke:1px rgba(255,255,255,.5);mix-blend-mode:screen}
 @media(max-width:700px){.hero-cover-image{background-position:center 44%}}
+
+/* Nome central em cinza translúcido, sem vermelho */
+.hero-cover-name{color:rgba(210,210,210,.42);-webkit-text-stroke:0;mix-blend-mode:normal;text-shadow:0 2px 24px rgba(0,0,0,.18)}
