@@ -45,3 +45,19 @@ footer{border-top:1px solid #3b3936}
 
 /* Nome central em cinza translúcido, sem vermelho */
 .hero-cover-name{color:rgba(210,210,210,.42);-webkit-text-stroke:0;mix-blend-mode:normal;text-shadow:0 2px 24px rgba(0,0,0,.18)}
+
+
+/* Correção final da capa: caminho Pages absoluto e nome cinza */
+.hero-cover .hero-cover-image{
+  background-color:#191919 !important;
+  background-image:linear-gradient(rgba(10,10,10,.08),rgba(10,10,10,.12)),url('/raquelbarboza-portfolio/586322ED-481D-4401-9C44-C8C17ECB223C.jpg') !important;
+  background-size:cover !important;
+  background-position:center 46% !important;
+}
+.hero-cover .hero-cover-name{
+  color:rgba(210,210,210,.42) !important;
+  -webkit-text-fill-color:rgba(210,210,210,.42) !important;
+  -webkit-text-stroke:0 !important;
+  mix-blend-mode:normal !important;
+  text-shadow:0 2px 24px rgba(0,0,0,.18) !important;
+}
