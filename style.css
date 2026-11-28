@@ -131,3 +131,12 @@ body,.top,footer,.intro,.work,.notes{background:#ffffff !important;color:#171717
 /* Área de texto da seção Sobre Mim, pronta para receber a apresentação */
 .about-copy{min-height:120px;max-width:680px}
 @media(max-width:700px){.about-copy{min-height:70px}}
+
+
+/* Sobre Mim: título discreto à esquerda e texto à direita */
+.intro{grid-template-columns:.65fr 1.35fr;gap:48px;padding:76px 12vw;align-items:start}
+.about-heading .eyebrow{margin:7px 0 0}
+.about-copy{min-height:0;max-width:650px;font:15px/1.75 'DM Sans',sans-serif;color:#393939}
+.about-copy p{margin:0 0 14px}
+.about-copy p:last-child{margin-bottom:0}
+@media(max-width:700px){.intro{grid-template-columns:1fr;gap:20px;padding:58px 7vw}.about-copy{font-size:14px;line-height:1.7}}
