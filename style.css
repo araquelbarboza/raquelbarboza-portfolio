@@ -140,3 +140,10 @@ body,.top,footer,.intro,.work,.notes{background:#ffffff !important;color:#171717
 .about-copy p{margin:0 0 14px}
 .about-copy p:last-child{margin-bottom:0}
 @media(max-width:700px){.intro{grid-template-columns:1fr;gap:20px;padding:58px 7vw}.about-copy{font-size:14px;line-height:1.7}}
+
+
+/* Contato mais compacto e discreto */
+.contact{padding:48px 12vw 54px}
+.contact-list{margin-top:22px;gap:9px}
+.contact-list a{font:16px/1.4 'DM Sans',sans-serif;padding-bottom:4px}
+@media(max-width:700px){.contact{padding:42px 7vw 48px}.contact-list{margin-top:18px;gap:8px}.contact-list a{font-size:15px}}
