@@ -97,3 +97,6 @@ body,.top,footer,.intro,.work,.notes{background:#ffffff !important;color:#171717
 
 /* Fotografias reais na galeria */
 .project-image img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+
+
+.project-link{display:block;color:inherit;text-decoration:none}
