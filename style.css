@@ -181,3 +181,21 @@ body,.top,footer,.intro,.work,.notes{background:#ffffff !important;color:#171717
   .about-heading{grid-column:2;grid-row:1}
   .about-copy{grid-column:2;grid-row:2;font-size:13px;line-height:1.6}
 }
+
+
+/* Retrato em tamanho ampliado (2x) à esquerda do Sobre Mim */
+.intro{grid-template-columns:440px minmax(0,1fr);column-gap:48px}
+.about-photo-inline{max-width:440px;width:100%}
+.about-photo-inline img{height:540px}
+@media(max-width:700px){
+  .intro{grid-template-columns:250px minmax(0,1fr);column-gap:16px}
+  .about-photo-inline{max-width:250px;width:100%}
+  .about-photo-inline img{height:380px}
+}
+@media(max-width:480px){
+  .intro{grid-template-columns:1fr;row-gap:18px}
+  .about-photo-inline{grid-column:1;grid-row:2;max-width:100%;width:100%}
+  .about-photo-inline img{height:auto;max-height:440px;object-fit:cover}
+  .about-heading{grid-column:1;grid-row:1}
+  .about-copy{grid-column:1;grid-row:3}
+}
