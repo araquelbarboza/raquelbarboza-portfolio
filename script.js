@@ -44,3 +44,29 @@ if(projectModal){
   projectModal.querySelectorAll('[data-modal-close]').forEach(el=>el.addEventListener('click',closeProjectModal));
   document.addEventListener('keydown',event=>{if(event.key==='Escape'&&projectModal.classList.contains('is-open'))closeProjectModal();});
 }
+
+
+/* Miniaturas em carrossel na página de Trabalhos */
+const selectedTrack=document.querySelector('#selected-work-track');
+if(selectedTrack){
+  document.querySelectorAll('.work-grid .project').forEach(project=>{
+    const slide=document.createElement('button');
+    slide.type='button';
+    slide.className='selected-work-slide';
+    const source=project.querySelector('.project-image img, .project-image iframe');
+    const thumb=document.createElement('img');
+    if(source?.tagName==='IMG'){
+      thumb.src=source.getAttribute('src');
+      thumb.alt=source.getAttribute('alt')||project.querySelector('h3')?.textContent||'';
+    }else if(source?.tagName==='IFRAME'){
+      const match=source.src.match(/youtube(?:-nocookie)?\.com\/embed\/([^?&/]+)/);
+      if(match) thumb.src='https://i.ytimg.com/vi/'+match[1]+'/hqdefault.jpg';
+      thumb.alt='Vídeo: '+(project.querySelector('h3')?.textContent||'');
+    }
+    const caption=document.createElement('span');
+    caption.textContent=project.querySelector('h3')?.textContent?.trim()||'';
+    slide.append(thumb,caption);
+    slide.addEventListener('click',()=>project.click());
+    selectedTrack.appendChild(slide);
+  });
+}
