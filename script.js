@@ -12,3 +12,35 @@ if(workCarousel&&prevCarousel&&nextCarousel){
   prevCarousel.addEventListener('click',()=>moveCarousel(-1));
   nextCarousel.addEventListener('click',()=>moveCarousel(1));
 }
+
+
+/* Abrir cada trabalho em uma janela sobreposta */
+const projectModal=document.querySelector('#project-modal');
+if(projectModal){
+  const modalTitle=projectModal.querySelector('#modal-title');
+  const modalCategory=projectModal.querySelector('.project-modal-category');
+  const modalMedia=projectModal.querySelector('.project-modal-media');
+  const closeProjectModal=()=>{
+    projectModal.classList.remove('is-open');
+    projectModal.setAttribute('aria-hidden','true');
+    document.body.classList.remove('modal-open');
+    modalMedia.replaceChildren();
+  };
+  document.querySelectorAll('.work-grid .project').forEach(project=>{
+    project.addEventListener('click',()=>{
+      const title=project.querySelector('h3')?.textContent?.trim()||'';
+      const category=project.querySelector('.project-meta p')?.textContent?.trim()||'';
+      const media=project.querySelector('.project-image img, .project-image iframe');
+      modalTitle.textContent=title;
+      modalCategory.textContent=category;
+      modalMedia.replaceChildren();
+      if(media) modalMedia.appendChild(media.cloneNode(true));
+      projectModal.classList.add('is-open');
+      projectModal.setAttribute('aria-hidden','false');
+      document.body.classList.add('modal-open');
+      projectModal.querySelector('.project-modal-close').focus();
+    });
+  });
+  projectModal.querySelectorAll('[data-modal-close]').forEach(el=>el.addEventListener('click',closeProjectModal));
+  document.addEventListener('keydown',event=>{if(event.key==='Escape'&&projectModal.classList.contains('is-open'))closeProjectModal();});
+}
