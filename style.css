@@ -126,3 +126,8 @@ body,.top,footer,.intro,.work,.notes{background:#ffffff !important;color:#171717
 .gallery-grid figure{margin:0;min-width:0;overflow:hidden;background:#f1f0ed}
 .gallery-grid img{display:block;width:100%;height:auto;object-fit:cover}
 @media(max-width:700px){.gallery{padding:58px 7vw 65px}.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+
+
+/* Área de texto da seção Sobre Mim, pronta para receber a apresentação */
+.about-copy{min-height:120px;max-width:680px}
+@media(max-width:700px){.about-copy{min-height:70px}}
