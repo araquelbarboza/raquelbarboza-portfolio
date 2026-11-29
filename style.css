@@ -260,3 +260,9 @@ body.modal-open{overflow:hidden}
   .selected-work-slide{flex-basis:190px}
   .selected-work-slide img{height:125px}
 }
+
+
+/* Miniaturas do carrossel de Trabalhos ampliadas em 2x */
+.selected-work-slide{flex-basis:460px}
+.selected-work-slide img{height:290px}
+@media(max-width:700px){.selected-work-slide{flex-basis:380px}.selected-work-slide img{height:250px}}
