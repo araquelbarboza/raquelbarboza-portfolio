@@ -446,3 +446,46 @@ body.modal-open{overflow:hidden}
   .portfolio-detail .detail-track img{height:320px !important;max-width:82vw !important}
   .portfolio-detail .detail-arrow{width:29px !important;height:29px !important;font-size:20px !important}
 }
+
+
+/* Teatro: imagens em escala maior e carrossel de ponta a ponta */
+.portfolio-detail .detail-carousel{
+  display:block !important;
+  position:relative !important;
+  margin-left:-8vw !important;
+  margin-right:-8vw !important;
+}
+.portfolio-detail .detail-track{
+  width:100% !important;
+  gap:18px !important;
+  padding:0 0 12px !important;
+}
+.portfolio-detail .detail-track img{
+  height:clamp(440px,62vw,760px) !important;
+  max-width:none !important;
+  width:auto !important;
+  object-fit:contain !important;
+}
+.portfolio-detail .detail-arrow{
+  position:absolute !important;
+  z-index:2 !important;
+  top:50% !important;
+  transform:translateY(-50%) !important;
+  background:rgba(11,11,11,.55) !important;
+  border-color:rgba(255,255,255,.55) !important;
+}
+.portfolio-detail .detail-arrow[data-prev]{left:18px !important}
+.portfolio-detail .detail-arrow[data-next]{right:18px !important}
+@media(max-width:700px){
+  .portfolio-detail .detail-carousel{
+    margin-left:-7vw !important;
+    margin-right:-7vw !important;
+  }
+  .portfolio-detail .detail-track{gap:10px !important}
+  .portfolio-detail .detail-track img{
+    height:430px !important;
+    max-width:none !important;
+  }
+  .portfolio-detail .detail-arrow[data-prev]{left:10px !important}
+  .portfolio-detail .detail-arrow[data-next]{right:10px !important}
+}
