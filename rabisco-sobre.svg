@@ -1,9 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 520" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 620" fill="none">
 <g stroke="#b20e20" stroke-linecap="round" stroke-linejoin="round">
-<path d="M-40 160 C100 70 150 70 250 180 S420 350 545 215 S710 55 820 150 S970 350 1090 260 S1260 80 1375 165 S1540 360 1650 255 S1770 130 1850 190" stroke-width="15" opacity=".94"/>
-<path d="M-40 178 C105 88 158 88 258 198 S426 368 552 233 S718 73 828 168 S978 368 1098 278 S1268 98 1383 183 S1548 378 1658 273 S1778 148 1850 208" stroke-width="5" opacity=".78"/>
-<path d="M-40 143 C95 53 142 53 242 163 S414 333 538 198 S704 38 814 133 S964 333 1084 243 S1254 63 1369 148 S1534 343 1644 238 S1764 113 1850 173" stroke-width="3" opacity=".7"/>
-<path d="M-40 360 C95 440 180 460 285 355 S455 150 575 280 S745 465 860 360 S1025 150 1140 260 S1310 445 1430 345 S1600 165 1715 285 S1800 390 1850 345" stroke-width="11" opacity=".9"/>
-<path d="M-40 378 C95 458 180 478 285 373 S455 168 575 298 S745 483 860 378 S1025 168 1140 278 S1310 463 1430 363 S1600 183 1715 303 S1800 408 1850 363" stroke-width="4" opacity=".75"/>
-<path d="M-40 342 C95 422 180 442 285 337 S455 132 575 262 S745 447 860 342 S1025 132 1140 242 S1310 427 1430 327 S1600 147 1715 267 S1800 372 1850 327" stroke-width="3" opacity=".72"/>
+<!-- linhas superiores: acompanham o contorno sem atravessar a área central do texto -->
+<path d="M-30 150 C120 40 210 35 330 95 S520 155 650 85 S860 25 1010 82 S1280 155 1430 80 S1660 35 1830 125" stroke-width="13" opacity=".94"/>
+<path d="M-30 169 C120 59 210 54 330 114 S520 174 650 104 S860 44 1010 101 S1280 174 1430 99 S1660 54 1830 144" stroke-width="4" opacity=".8"/>
+<path d="M-30 132 C120 22 210 17 330 77 S520 137 650 67 S860 7 1010 64 S1280 137 1430 62 S1660 17 1830 107" stroke-width="3" opacity=".7"/>
+<!-- linhas inferiores -->
+<path d="M-30 470 C120 565 230 590 350 525 S550 455 680 520 S900 595 1040 525 S1300 455 1440 525 S1680 575 1830 465" stroke-width="13" opacity=".94"/>
+<path d="M-30 489 C120 584 230 609 350 544 S550 474 680 539 S900 614 1040 544 S1300 474 1440 544 S1680 594 1830 484" stroke-width="4" opacity=".8"/>
+<path d="M-30 452 C120 547 230 572 350 507 S550 437 680 502 S900 577 1040 507 S1300 437 1440 507 S1680 557 1830 447" stroke-width="3" opacity=".7"/>
+<!-- curvas laterais que enquadram a composição -->
+<path d="M70 160 C15 240 18 365 95 455" stroke-width="7" opacity=".85"/>
+<path d="M90 160 C35 240 38 365 115 455" stroke-width="2.5" opacity=".7"/>
+<path d="M1730 155 C1795 245 1788 365 1710 460" stroke-width="7" opacity=".85"/>
+<path d="M1710 155 C1775 245 1768 365 1690 460" stroke-width="2.5" opacity=".7"/>
 </g></svg>
