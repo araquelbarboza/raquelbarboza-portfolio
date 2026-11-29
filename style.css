@@ -489,3 +489,19 @@ body.modal-open{overflow:hidden}
   .portfolio-detail .detail-arrow[data-prev]{left:10px !important}
   .portfolio-detail .detail-arrow[data-next]{right:10px !important}
 }
+
+
+/* Teatro, Audiovisual e Dança: identidade escura e mídias em escala ampla */
+.portfolio-detail{
+  background:#0b0b0b !important;
+  color:#f1efeb !important;
+}
+.portfolio-detail .detail-video{
+  width:100% !important;
+  max-width:none !important;
+  background:#171717 !important;
+}
+.portfolio-detail .detail-video iframe{
+  width:100% !important;
+  height:100% !important;
+}
