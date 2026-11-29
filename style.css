@@ -378,3 +378,71 @@ body.modal-open{overflow:hidden}
 @media(max-width:700px){
   .portfolio-detail .detail-project h1{font-size:30px}
 }
+
+
+/* Teatro: restaura a página escura e amplia novamente as imagens */
+.portfolio-detail{
+  background:#0b0b0b !important;
+  color:#f1efeb !important;
+  padding:82px 8vw 110px !important;
+}
+.portfolio-detail .section-head{
+  border-color:#383634 !important;
+}
+.portfolio-detail .section-head span{
+  color:#aaa7a1 !important;
+}
+.portfolio-detail .detail-project{
+  border-color:#383634 !important;
+  padding:50px 0 65px !important;
+}
+.portfolio-detail .detail-project h1{
+  font:500 clamp(38px,6vw,76px)/1 'Playfair Display',serif !important;
+  letter-spacing:-.04em !important;
+  color:#f1efeb !important;
+  margin:0 0 25px !important;
+}
+.portfolio-detail .detail-carousel{
+  display:grid !important;
+  grid-template-columns:42px minmax(0,1fr) 42px !important;
+  align-items:center !important;
+  gap:12px !important;
+}
+.portfolio-detail .detail-track{
+  display:flex !important;
+  gap:14px !important;
+  overflow-x:auto !important;
+  scroll-snap-type:x mandatory !important;
+  padding:0 0 10px !important;
+  scrollbar-color:#777 transparent !important;
+}
+.portfolio-detail .detail-track img{
+  height:clamp(280px,48vw,570px) !important;
+  width:auto !important;
+  max-width:82vw !important;
+  object-fit:contain !important;
+  background:#171717 !important;
+  scroll-snap-align:center !important;
+}
+.portfolio-detail .detail-arrow{
+  width:38px !important;
+  height:38px !important;
+  border:1px solid #777 !important;
+  color:#f1efeb !important;
+  background:transparent !important;
+}
+.portfolio-detail .detail-credit{
+  color:#aaa !important;
+}
+.portfolio-detail .detail-description{
+  color:#d0ccc6 !important;
+  font:17px/1.7 'DM Sans',sans-serif !important;
+}
+@media(max-width:700px){
+  .portfolio-detail{padding:60px 7vw 80px !important}
+  .portfolio-detail .detail-project{padding:38px 0 48px !important}
+  .portfolio-detail .detail-project h1{font-size:38px !important}
+  .portfolio-detail .detail-carousel{grid-template-columns:30px minmax(0,1fr) 30px !important;gap:5px !important}
+  .portfolio-detail .detail-track img{height:320px !important;max-width:82vw !important}
+  .portfolio-detail .detail-arrow{width:29px !important;height:29px !important;font-size:20px !important}
+}
