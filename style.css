@@ -651,3 +651,37 @@ body.modal-open{overflow:hidden}
   .inquietacao-project .inquietacao-info{border-left:0;border-top:1px solid #383634;padding:14px 0 0}
   .inquietacao-project .detail-track img{height:160px !important;max-width:220px !important}
 }
+
+/* Afeto Shop: mesma composição compacta dos demais projetos */
+.afeto-project .afeto-main{
+  display:grid;
+  grid-template-columns:minmax(0,1.15fr) minmax(240px,.85fr);
+  gap:38px;
+  align-items:center;
+  margin:0 0 26px;
+}
+.afeto-project .detail-video{width:100% !important;max-width:620px !important}
+.afeto-project .afeto-info{
+  align-self:stretch;display:flex;flex-direction:column;justify-content:center;
+  border-left:1px solid #383634;padding:24px 0 24px 30px;
+}
+.afeto-project .afeto-info .detail-credit{margin:0;line-height:1.8}
+.afeto-project .detail-carousel{
+  display:flex !important;position:relative !important;margin:0 !important;
+  gap:12px !important;align-items:center !important;
+}
+.afeto-project .detail-track{
+  width:auto !important;flex:1 !important;gap:12px !important;overflow-x:auto !important;
+}
+.afeto-project .detail-track img{
+  height:210px !important;max-width:260px !important;width:auto !important;object-fit:cover !important;
+}
+.afeto-project .detail-arrow{
+  position:static !important;transform:none !important;flex:0 0 34px !important;
+  width:34px !important;height:34px !important;
+}
+@media(max-width:700px){
+  .afeto-project .afeto-main{grid-template-columns:1fr;gap:14px}
+  .afeto-project .afeto-info{border-left:0;border-top:1px solid #383634;padding:14px 0 0}
+  .afeto-project .detail-track img{height:160px !important;max-width:220px !important}
+}
