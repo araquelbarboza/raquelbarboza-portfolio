@@ -368,14 +368,13 @@ body.modal-open{overflow:hidden}
 }
 
 
-/* Títulos dos projetos: tipografia contemporânea e leve */
+/* Títulos dos projetos: restaura a tipografia anterior */
 .portfolio-detail .detail-project h1{
-  font-family:'DM Sans',sans-serif;
-  font-size:clamp(27px,3.2vw,38px);
-  font-weight:400;
-  letter-spacing:-.025em;
-  line-height:1.2;
+  font:500 clamp(28px,3.5vw,42px)/1.15 'Playfair Display',serif;
+  letter-spacing:-.035em;
+  margin:0 0 20px;
+  color:#171717;
 }
 @media(max-width:700px){
-  .portfolio-detail .detail-project h1{font-size:27px}
+  .portfolio-detail .detail-project h1{font-size:30px}
 }
