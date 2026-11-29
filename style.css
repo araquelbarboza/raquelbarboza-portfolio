@@ -266,3 +266,8 @@ body.modal-open{overflow:hidden}
 .selected-work-slide{flex-basis:460px}
 .selected-work-slide img{height:290px}
 @media(max-width:700px){.selected-work-slide{flex-basis:380px}.selected-work-slide img{height:250px}}
+
+
+/* Carrossel de Trabalhos com mais largura lateral */
+.selected-work-carousel{margin-left:-12vw;margin-right:-12vw;padding-left:5vw;padding-right:5vw}
+@media(max-width:700px){.selected-work-carousel{margin-left:-7vw;margin-right:-7vw;padding-left:5vw;padding-right:5vw}}
