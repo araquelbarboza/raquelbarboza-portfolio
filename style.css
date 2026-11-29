@@ -505,3 +505,12 @@ body.modal-open{overflow:hidden}
   width:100% !important;
   height:100% !important;
 }
+
+
+/* Pequena redução no tamanho das fotos do carrossel, mantendo o layout amplo */
+.portfolio-detail .detail-track img{
+  height:clamp(400px,56vw,680px) !important;
+}
+@media(max-width:700px){
+  .portfolio-detail .detail-track img{height:400px !important}
+}
