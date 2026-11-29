@@ -541,3 +541,22 @@ body.modal-open{overflow:hidden}
   .intro .about-copy{margin:0;max-width:100%;font-size:15px;line-height:1.7}
   .about-line-art{left:-28vw;width:156vw;top:52%;height:260px;opacity:.72}
 }
+
+
+/* Enquadramento do rabisco: espaço central livre para leitura */
+.intro .about-line-art{
+  top:50% !important;
+  height:100% !important;
+  max-height:620px;
+  opacity:.9;
+}
+.intro .about-line-art img{object-fit:fill;}
+@media(max-width:700px){
+  .intro .about-line-art{
+    top:50% !important;
+    height:100% !important;
+    max-height:640px;
+    left:-28vw;
+    width:156vw;
+  }
+}
