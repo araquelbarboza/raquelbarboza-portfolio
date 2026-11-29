@@ -69,4 +69,31 @@ if(selectedTrack){
     slide.addEventListener('click',()=>project.click());
     selectedTrack.appendChild(slide);
   });
+
+  /* Avanço automático do carrossel de Trabalhos */
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!reducedMotion && selectedTrack.children.length > 1) {
+    let autoplayPaused = false;
+    const pauseAutoplay = () => { autoplayPaused = true; };
+    const resumeAutoplay = () => { autoplayPaused = false; };
+    selectedTrack.addEventListener('mouseenter', pauseAutoplay);
+    selectedTrack.addEventListener('mouseleave', resumeAutoplay);
+    selectedTrack.addEventListener('focusin', pauseAutoplay);
+    selectedTrack.addEventListener('focusout', resumeAutoplay);
+    document.addEventListener('visibilitychange', () => {
+      autoplayPaused = document.hidden;
+    });
+    window.setInterval(() => {
+      if (autoplayPaused || document.hidden) return;
+      const firstSlide = selectedTrack.querySelector('.selected-work-slide');
+      if (!firstSlide) return;
+      const gap = parseFloat(getComputedStyle(selectedTrack).gap) || 14;
+      const step = firstSlide.getBoundingClientRect().width + gap;
+      const atEnd = selectedTrack.scrollLeft + selectedTrack.clientWidth >= selectedTrack.scrollWidth - 8;
+      selectedTrack.scrollTo({
+        left: atEnd ? 0 : selectedTrack.scrollLeft + step,
+        behavior: 'smooth'
+      });
+    }, 3500);
+  }
 }
