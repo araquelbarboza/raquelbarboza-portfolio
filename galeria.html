@@ -33,4 +33,25 @@
 </div></section>
 </main>
 <footer><a class="wordmark" href="index.html">Raquel Barboza<span>®</span></a><span>PORTFÓLIO ARTÍSTICO · 2026</span><a href="index.html">INÍCIO ↑</a></footer><script src="script.js"></script>
+<script>
+/* Calcula a altura de cada peça para formar um mosaico sem espaços vazios */
+(function(){
+  const grid=document.querySelector('.gallery-grid');
+  if(!grid)return;
+  const layout=()=>{
+    const styles=getComputedStyle(grid);
+    const row=parseFloat(styles.gridAutoRows)||8;
+    const gap=parseFloat(styles.rowGap)||14;
+    grid.querySelectorAll('figure').forEach(figure=>{
+      figure.style.gridRowEnd='auto';
+      const height=figure.getBoundingClientRect().height;
+      figure.style.gridRowEnd='span '+Math.ceil((height+gap)/(row+gap));
+    });
+  };
+  const images=[...grid.querySelectorAll('img')];
+  Promise.all(images.map(img=>img.decode?img.decode().catch(()=>{}):Promise.resolve())).then(layout);
+  window.addEventListener('resize',layout);
+  images.forEach(img=>img.addEventListener('load',layout));
+})();
+</script>
 </body></html>
