@@ -50,7 +50,7 @@ footer{border-top:1px solid #3b3936}
 /* Correção final da capa: caminho Pages absoluto e nome cinza */
 .hero-cover .hero-cover-image{
   background-color:#191919 !important;
-  background-image:linear-gradient(rgba(10,10,10,.08),rgba(10,10,10,.12)),url('/raquelbarboza-portfolio/fotocapaoriginal.png') !important;
+  background-image:linear-gradient(rgba(10,10,10,.08),rgba(10,10,10,.12)),url('/fotocapaoriginal.png') !important;
   background-size:cover !important;
   background-position:center 46% !important;
 }
