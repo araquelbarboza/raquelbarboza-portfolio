@@ -685,3 +685,8 @@ body.modal-open{overflow:hidden}
   .afeto-project .afeto-info{border-left:0;border-top:1px solid #383634;padding:14px 0 0}
   .afeto-project .detail-track img{height:160px !important;max-width:220px !important}
 }
+
+
+/* Imagem real da capa: renderizada como elemento para evitar falhas no background */
+.hero-cover .hero-cover-image{overflow:hidden;background:#191919 !important;}
+.hero-cover .hero-cover-image img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 46%;display:block;}
